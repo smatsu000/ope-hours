@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>入力内容の確認</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+  <h1 class="title">入力内容の確認</h1>
+
+<!-- 登録内容確認のためのデータ呼び出しを付与したアノテーションを使って表示 -->
+  <div class="content">
+    <div class="show-data">
+      <p>業者:<strong th:text="${company}"></strong></p>
+      <p>ドライバー名:<strong th:text="${driver}"></strong></p>
+      <p>オーダー:<strong th:text="${order_no}"></strong></p>
+      <p>荷卸開始時間:<strong th:text="${startTime}"></strong></p>
+      <p>荷卸終了時間:<strong th:text="${finishTime}"></strong></p>
+      <p>備考:<strong th:text="${comment}"></strong></p>
+    </div>
+
+    <!--　データ改ざんぼうしのためhidden でデータ送信 -->
+    <form th:action="@{/register}" method="post">
+      <input type="hidden" name="company" th:value="${company}">
+      <input type="hidden" name="driver" th:value="${driver}">
+      <input type="hidden" name="order_no" th:value="${order_no}">
+      <input type="hidden" name="startTime" th:value="${startTime}">
+      <input type="hidden" name="finishTime" th:value="${finishTime}">
+      <input type="hidden" name="comment" th:value="${comment}">
+
+      <div class="button-group">
+        <a th:href="@{/form}" class="button-back">戻る</a>
+        <input type="submit" class="button-next" value="登録">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
