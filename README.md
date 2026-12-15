@@ -2,7 +2,7 @@
 
 
 # ope-hours
-トラック荷卸時間の記録、計算とそのデータの照会ができるシステムです。<br>
+トラック荷卸時間の記録、そのデータの照会ができるシステムです。<br>
 <br>
 **記録画面**
 <img width="960" height="564" alt="スクリーンショット 2026-12-13 175852" src="https://github.com/user-attachments/assets/e177ba52-0b0e-451e-b629-689232dddb26" />
