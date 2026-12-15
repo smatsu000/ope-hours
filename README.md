@@ -4,17 +4,6 @@
 # ope-hours
 トラック荷卸時間の記録、そのデータの照会ができるシステムです。<br>
 <br>
-**記録画面**
-<img width="960" height="564" alt="スクリーンショット 2026-12-13 175852" src="https://github.com/user-attachments/assets/e177ba52-0b0e-451e-b629-689232dddb26" />
-
-動作確認資料（動画）
-https://drive.google.com/file/d/1ao6wEVBd5ZZc1khSskCftgHoQvnV127o/view?usp=sharing<br>
-<br>
-**データ確認画面**
-<img width="960" height="564" alt="【動作確認資料②】登録データ確認画面" src="https://github.com/user-attachments/assets/259ccf98-f2cc-4e31-937e-a3a7e368c2db" />
-
-
-
 ## 作った背景
 紙の様式ではなくフォーム入力により運行情報を集計できるシステムを作成することで、リアルタイムでのデータ確認や分析まで行いたいと考えました。弊社では、車両ごとの運行情報の記録と輸送指示を、紙の様式と口頭でのやり取りによって行っていました。運行情報はドライバーが用紙に記入し、出荷元である弊社拠点へ返却した後、担当者が集計用のExcelファイルに転記するという流れです。
 
@@ -23,7 +12,23 @@ https://drive.google.com/file/d/1ao6wEVBd5ZZc1khSskCftgHoQvnV127o/view?usp=shari
 **情報が届くまでに時間がかかる**：ドライバーが用紙を出荷元拠点へ返却するまで、記入内容を確認できませんでした。<br>
 **集計に手間がかかる**：データを集計するには用紙の内容をExcelへ手作業で転記する必要があり、多くの時間を要していました。
 
-そこで、紙の様式に代えて、運行情報をフォームから入力し、自動で集計できるシステムを作成することにしました。これにより、用紙の返却と転記作業をなくし、運行状況のリアルタイムな確認とデータ分析ができる状態を目指しています。
+そこで、紙の様式に代えて、運行情報をフォームから入力し、自動で集計できるシステムを作成することにしました。これにより、用紙の返却と転記作業をなくし、運行状況のリアルタイムな確認とデータ分析ができる状態を目指しています。<br>
+## 実際の画面
+動作確認資料（動画）
+https://drive.google.com/file/d/1ao6wEVBd5ZZc1khSskCftgHoQvnV127o/view?usp=sharing<br>
+<br>
+**記録画面**
+<img width="960" height="564" alt="スクリーンショット 2026-12-13 175852" src="https://github.com/user-attachments/assets/e177ba52-0b0e-451e-b629-689232dddb26" />
+<br>
+<br>
+**データ確認画面**
+<img width="960" height="564" alt="【動作確認資料②】登録データ確認画面" src="https://github.com/user-attachments/assets/259ccf98-f2cc-4e31-937e-a3a7e368c2db" />
+
+## 画面遷移図
+<img width="533" height="284" alt="画面遷移図" src="https://github.com/user-attachments/assets/cf69d67e-defa-4caf-a505-ef474673193f" />
+
+
+
 
 ## 主な機能
 ### ドライバー側
@@ -77,5 +82,3 @@ https://drive.google.com/file/d/1ao6wEVBd5ZZc1khSskCftgHoQvnV127o/view?usp=shari
 - ログイン機能
 - クラウドへの公開
 - 経理関連業務へのリンク（単価マスタ参照など）
-- オフライン時の一時保存機能（ドライバー側画面）
-
